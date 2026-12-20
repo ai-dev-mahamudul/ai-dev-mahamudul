@@ -18,8 +18,9 @@
 
 ## 👋 About Me
 
-I'm a **CSE student and full-stack developer** from Bangladesh. I build **web applications and interactive storefronts** — a 360° product viewer, a physics-driven clothing rail, cart and checkout flows — plus **automation pipelines** that publish on their own.
+I'm a **CSE student and full-stack developer** from Bangladesh. I build **complete web applications end to end** — front end, back end, and database — from interactive storefronts with a 360° product viewer and cart/checkout flows, to the APIs, data layer, and **automation pipelines** behind them that publish on their own.
 
+- 🗄️ **Full setup:** front end + back end + database — an app built completely, every layer
 - 🚀 Everything below is **live** — no screenshots, no mockups
 - 📱 Mobile-first, always: tested on a real phone, not just a big screen
 - ⚡ Obsessed with speed: my portfolio scores **100 on PageSpeed mobile**
@@ -36,7 +37,9 @@ I'm a **CSE student and full-stack developer** from Bangladesh. I build **web ap
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-0ea5e9?style=for-the-badge&logo=fastapi&logoColor=white)
+![Databases](https://img.shields.io/badge/Databases-SQL_%C2%B7_NoSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
 ![Automation](https://img.shields.io/badge/Automation_Pipelines-7c3aed?style=for-the-badge&logo=githubactions&logoColor=white)
 
@@ -46,7 +49,7 @@ I'm a **CSE student and full-stack developer** from Bangladesh. I build **web ap
 
 ## 🌟 Featured Projects
 
-### 🛍️ [DENIM.BD](https://github.com/ai-dev-mahamudul/denim-bd-jeans-store) — E-commerce Front End
+### 🛍️ [DENIM.BD](https://github.com/ai-dev-mahamudul/denim-bd-jeans-store) — E-commerce Web App
 A mobile-first e-commerce site I designed and built end to end. The centerpiece is a **360° product viewer** — drag and the product spins with your finger — backed by a **cart and WhatsApp order flow** built on deep links, floating pill navigation, and instant static loads.
 
 [![Live](https://img.shields.io/badge/Live_Site-Open-1D4E9E?style=flat-square&logo=googlechrome&logoColor=white)](https://ai-dev-mahamudul.github.io/denim-bd-jeans-store/)
