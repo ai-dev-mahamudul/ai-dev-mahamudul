@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ai-dev-mahamudul.github.io/mahamudul-portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mahamudul.is-a.dev)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/Mahamudul_hasan_gs?s=t)
 [![Email](https://img.shields.io/badge/Email-mahmudul100b%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahmudul100b@gmail.com)
 
@@ -67,7 +67,7 @@ An AI & tech news portal running on an **automated publishing pipeline** I built
 ### 💼 [Portfolio](https://github.com/ai-dev-mahamudul/mahamudul-portfolio) — Interactive Developer Portfolio
 Dark coding aesthetic with a **live editable code editor** (write code, hit Run), animated logo, robotic cursor, embedded live previews of every project above, and a **PageSpeed mobile score of 100**.
 
-[![Live](https://img.shields.io/badge/Live_Site-Open-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white)](https://ai-dev-mahamudul.github.io/mahamudul-portfolio/)
+[![Live](https://img.shields.io/badge/Live_Site-Open-0ea5e9?style=flat-square&logo=googlechrome&logoColor=white)](https://mahamudul.is-a.dev)
 
 ---
 
